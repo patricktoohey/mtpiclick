@@ -186,7 +186,7 @@ class menu_navigation:
             # Need to implemet down arrow button
         ],
 
-        m.function_allocations: [
+        m.functions: [
             m.function_allocations,
             m.logic_outputs,
             m.logic_inputs,
