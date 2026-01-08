@@ -45,7 +45,7 @@ class menu:
     charts = "Charts"
     large_weight_display = "Large Weight Display"
     dynamic_verification_test = "Dynamic Verification Test"
-    min_oiml_info = "MID OIML Info"
+    mid_oiml_info = "MID OIML Info"
 
     # Packages
     active_package = "Active Package"
