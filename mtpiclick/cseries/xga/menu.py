@@ -25,6 +25,7 @@ class menu:
     production_data = "Production Data"
     packages = "Packages"
     actions = "Actions"
+    setup = "Setup"
     maintenance = "Maintenance"
     
     '''
