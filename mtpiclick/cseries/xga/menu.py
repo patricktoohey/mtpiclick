@@ -197,3 +197,10 @@ class menu:
     output_actions = "Output Actions"
     extra_counter_actions = "Extra Counter: Actions"
     message_actions = "Message Actions"
+
+    '''
+    Arrow Down Buttons
+    '''
+
+    second_pane_down = "Pane3"
+    third_pane_down = ""
