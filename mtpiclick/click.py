@@ -93,3 +93,23 @@ class window:
             if (window.value(control) == value):
                 return control
     
+    # Iterates through a mapping of buttons to find the correct sequence to navigate to the desired screen
+    def button_find_click(map, start, target, path=None, visited=None):
+        if path is None:
+            path = []
+        if visited is None:
+            visited = set()
+        
+        path.append(start)
+        visited.add(start)
+    
+        if start == target:
+            return path
+
+        for neighbor in map.get(start, []):
+            if neighbor not in visited:
+                result = window.button_find_click(map, neighbor, target, path.copy(), visited.copy())
+                if result:
+                    for buttons in result:
+                        window.click(buttons)
+                    break
