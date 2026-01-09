@@ -86,10 +86,10 @@ class window:
     def get(self, target, value=""):
         self.app.top_window().set_focus()
         if value == "":
-            return self.dlg.child_window(auto_id = target)
+            return self.dlg.child_window(best_match = target)
 
         for index in range(4):
-            control = self.dlg.child_window(auto_id = target, found_index=index)
+            control = self.dlg.child_window(best_match = target, found_index=index)
             if (window.value(control) == value):
                 return control
     
