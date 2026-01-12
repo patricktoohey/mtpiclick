@@ -111,5 +111,5 @@ class window:
                 result = window.button_find_click(self, map, neighbor, target, sequence.copy(), visited.copy())
                 if result:
                     for buttons in result:
-                        window.click(buttons)
+                        window.click(self, buttons)
                     break
